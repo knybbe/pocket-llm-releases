@@ -61,4 +61,4 @@ When `HEXAGON_SDK_ROOT` is provided on the build machine, the Hexagon DSP skelet
 
 ## Models (Downloaded at Runtime, Never Bundled)
 
-Model weights listed in `app/src/main/assets/models.json` (Qwen3.5-0.8B / Qwen3.5-2B GGUFs from Unsloth/Qwen, Apache-2.0) are downloaded by the user at runtime and are not committed to or bundled in this repository.
+Model weights listed in `app/src/main/assets/models.json` (Ministral 3 3B by Mistral AI, Gemma 4 E4B and 12B by Google, gpt-oss-20b by OpenAI; GGUF conversions by Unsloth; all Apache-2.0) are downloaded by the user at runtime and are not committed to or bundled in this repository.
